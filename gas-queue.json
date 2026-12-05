@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T03:31:23.028Z",
+ "pcAt": "2026-12-05T03:35:47.698Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -38,13 +38,13 @@
    "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1130/wch26-how.mp4",
    "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1130/cover.jpg",
    "ig": {
-    "post": true,
+    "post": false,
     "caption": "How is the world chess title won? 🏆\nGukesh vs Sindarov, Geneva 2026: the rules of the match in one minute.\n👇 Who do you think wins the match?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Gukesh #WorldChessChampionship #Sindarov #chesstok\n\n.\n.\n.\nAnswer: Up to 14 games, first to 7.5 points. Tiebreaks on 12 December if it ends 7-7.",
     "key": "How is the world chess title won? 🏆",
     "thumbOffsetMs": 1000
    },
    "threads": {
-    "post": true,
+    "post": false,
     "text": "How is the world chess title won? 🏆\n\nGukesh vs Sindarov, Geneva 2026: the rules of the match in one minute.\n👇 Who do you think wins the match?\nAnswer: Up to 14 games, first to 7.5 points. Tiebreaks on 12 December if it ends 7-7.\n\n#chess",
     "key": "How is the world chess title won? 🏆",
     "topicTag": "chess",
