@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T07:33:42.983Z",
+ "pcAt": "2026-12-05T07:34:52.036Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -60,41 +60,19 @@
    "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1300/famous-riemann-anderssen-3d.mp4",
    "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1300/cover.jpg",
    "ig": {
-    "post": true,
+    "post": false,
     "caption": "The King's Gambit, and Black mates first. ♟\n♟ Anderssen's Counterpunch · Fritz Riemann vs Adolf Anderssen · 1876\nWatch for the finish: 16... Rxf1#.\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #KingsGambit #Anderssen #chessgame",
     "key": "Anderssen's Counterpunch · Fritz Riemann vs Adolf Anderssen · 18",
     "thumbOffsetMs": 1000
    },
    "threads": {
-    "post": true,
+    "post": false,
     "text": "The King's Gambit, and Black mates first. ♟\n\n♟ Anderssen's Counterpunch · Fritz Riemann vs Adolf Anderssen · 1876\nWatch for the finish: 16... Rxf1#.\n\n#chess",
     "key": "Anderssen's Counterpunch · Fritz Riemann vs Adolf Anderssen · 18",
     "topicTag": "chess",
     "replyControl": "everyone"
    },
    "src": "7cb886df977fce94de29ddc109c2b53a71b07fa48e04382f48e730240d1ba248"
-  },
-  {
-   "day": "2026-12-05",
-   "slot": "1430",
-   "at": "2026-12-05T14:30:00+08:00",
-   "title": "Why did Gukesh lose game 5?",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1430/wch26-g5.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1430/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "One queen trade lost game 5. ♟\nSindarov vs Gukesh, World Championship 2026, game 5: a level position, one trade, and a rook ending Black could not hold.\n👇 Would you have traded queens?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Gukesh #WorldChessChampionship #Sindarov #chesstok\n\n.\n.\n.\nAnswer: Game 5: Sindarov 1-0 in 47 moves, the first win of the match after four draws.",
-    "key": "One queen trade lost game 5. ♟",
-    "thumbOffsetMs": 1000
-   },
-   "threads": {
-    "post": true,
-    "text": "One queen trade lost game 5. ♟\n\nSindarov vs Gukesh, World Championship 2026, game 5: a level position, one trade, and a rook ending Black could not hold.\n👇 Would you have traded queens?\nAnswer: Game 5: Sindarov 1-0 in 47 moves, the first win of the match after four draws.\n\n#chess",
-    "key": "One queen trade lost game 5. ♟",
-    "topicTag": "chess",
-    "replyControl": "everyone"
-   },
-   "src": "376bdeadb06a7e0d5eb9ec59e19ac5f9195ace4f750f35d3b812ff8fb509fe9d"
   },
   {
    "day": "2026-12-05",
