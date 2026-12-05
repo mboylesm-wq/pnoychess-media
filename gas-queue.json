@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T03:13:25.512Z",
+ "pcAt": "2026-12-05T03:24:30.607Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -16,19 +16,41 @@
    "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1115/chess-ninja-battle2.mp4",
    "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1115/cover.jpg",
    "ig": {
-    "post": true,
+    "post": false,
     "caption": "Rooftop champion. Never lost in the rain. Then the bishop came home. 🥷♝\nTHE CHESS NINJA · Battle 2 of 5 · vs Bruce Leaf\nNever underestimate the bishop.\nAI-generated parody: invented characters, not real people.\nFollow @PnoyChess for a new chess battle every day.\n#chess #kungfu #chessninja #bishop",
     "key": "Rooftop champion. Never lost in the rain",
     "thumbOffsetMs": 1000
    },
    "threads": {
-    "post": true,
+    "post": false,
     "text": "Rooftop champion. Never lost in the rain. Then the bishop came home. 🥷♝\n\nTHE CHESS NINJA · Battle 2 of 5 · vs Bruce Leaf\nNever underestimate the bishop.\nAI-generated parody: invented characters, not real people.\n\n#chess",
     "key": "Rooftop champion. Never lost in the rain",
     "topicTag": "chess",
     "replyControl": "everyone"
    },
    "src": "0ddf00976885275d23f302f804ec91df4023df0c550f5a7fccb0333a0c6afc46"
+  },
+  {
+   "day": "2026-12-05",
+   "slot": "1130",
+   "at": "2026-12-05T11:30:00+08:00",
+   "title": "How is the world title won?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1130/wch26-how.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1130/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "How is the world chess title won? 🏆\nGukesh vs Sindarov, Geneva 2026: the rules of the match in one minute.\n👇 Who do you think wins the match?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Gukesh #WorldChessChampionship #Sindarov #chesstok\n\n.\n.\n.\nAnswer: Up to 14 games, first to 7.5 points. Tiebreaks on 12 December if it ends 7-7.",
+    "key": "How is the world chess title won? 🏆",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "How is the world chess title won? 🏆\n\nGukesh vs Sindarov, Geneva 2026: the rules of the match in one minute.\n👇 Who do you think wins the match?\nAnswer: Up to 14 games, first to 7.5 points. Tiebreaks on 12 December if it ends 7-7.\n\n#chess",
+    "key": "How is the world chess title won? 🏆",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "b4990fe496372833cc6a6519306c924eaec8a400aeb8aae62f23fe98fd22d2f4"
   },
   {
    "day": "2026-12-05",
