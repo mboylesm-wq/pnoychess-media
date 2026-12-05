@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T02:43:19.441Z",
+ "pcAt": "2026-12-05T02:52:38.825Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -8,21 +8,6 @@
  "igUserId": "17841434973631446",
  "note": "Written by Mark's PC (chess/publisher/gas-queue.mjs) for the Google poster (tools/gas-poster). Approved reels only.",
  "slots": [
-  {
-   "day": "2026-12-05",
-   "slot": "1000",
-   "at": "2026-12-05T10:00:00+08:00",
-   "title": "How is the world title won?",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1000/wch26-how.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1000/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "How is the world chess title won? 🏆\nGukesh vs Sindarov, Geneva 2026: the rules of the match in one minute.\n👇 Who do you think wins the match?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Gukesh #WorldChessChampionship #Sindarov #chesstok\n\n.\n.\n.\nAnswer: Up to 14 games, first to 7.5 points. Tiebreaks on 12 December if it ends 7-7.",
-    "key": "How is the world chess title won? 🏆",
-    "thumbOffsetMs": 1000
-   },
-   "src": "8df5647b9e6e7a15a51dbf2bcf2cd29d4270422ae9a5c3968d43228326ded325"
-  },
   {
    "day": "2026-12-05",
    "slot": "1115",
@@ -87,7 +72,7 @@
     "topicTag": "chess",
     "replyControl": "everyone"
    },
-   "src": "584f4d93f722777f9fea6cf1c5e62b0468a669e945fe5630f2835e0f093fc639"
+   "src": "376bdeadb06a7e0d5eb9ec59e19ac5f9195ace4f750f35d3b812ff8fb509fe9d"
   },
   {
    "day": "2026-12-05",
@@ -146,7 +131,7 @@
     "key": "The World Champion lost in 25 moves. ♟",
     "thumbOffsetMs": 1000
    },
-   "src": "cf4638c087c5a4a1b63ff29da09844245e4b8f838317622beacdb24885e07394"
+   "src": "af9b23216d3a332c5722b2ac54e71e81ff7d6f2ae32591a52119985291e6ab8b"
   },
   {
    "day": "2026-12-06",
