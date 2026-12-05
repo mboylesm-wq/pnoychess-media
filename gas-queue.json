@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T03:54:20.347Z",
+ "pcAt": "2026-12-05T03:58:57.390Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -257,6 +257,28 @@
     "replyControl": "everyone"
    },
    "src": "2ceb89e2d262aee952e9dd6f02efb40c80a12467f679e87a68ed6457e56f78b7"
+  },
+  {
+   "day": "2026-12-07",
+   "slot": "1300",
+   "at": "2026-12-07T13:00:00+08:00",
+   "title": "Young Botvinnik in 3D: G. Abramovic vs Mikhail Botvinnik (1924)",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1300/famous-abramovic-botvinnik-3d.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1300/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "A queen sacrifice opens the h-file. ♟\n♟ Young Botvinnik · G. Abramovic vs Mikhail Botvinnik · 1924\nWatch for 16... Qxh2+!! and the checkmate that follows.\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #Botvinnik #checkmate #chessgame",
+    "key": "Young Botvinnik · G. Abramovic vs Mikhail Botvinnik · 1924",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "A queen sacrifice opens the h-file. ♟\n\n♟ Young Botvinnik · G. Abramovic vs Mikhail Botvinnik · 1924\nWatch for 16... Qxh2+!! and the checkmate that follows.\n\n#chess",
+    "key": "Young Botvinnik · G. Abramovic vs Mikhail Botvinnik · 1924",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "56c0610dce9d7c22a2aa295abe5deb61d25d331f27ffafaeadb8dfdf5cc98489"
   },
   {
    "day": "2026-12-07",
