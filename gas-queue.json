@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T13:01:25.156Z",
+ "pcAt": "2026-12-05T13:03:13.163Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -176,6 +176,28 @@
     "replyControl": "everyone"
    },
    "src": "7ac287c3532182d36f17e50f712a80f0d789b119b694e2ab50b6d1217668f7ad"
+  },
+  {
+   "day": "2026-12-06",
+   "slot": "1700",
+   "at": "2026-12-06T17:00:00+08:00",
+   "title": "3-Move Checkmate: the Basman's Defense Trap",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-06/reel-2026-12-06-1700/2026-12-06_1700.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-06/reel-2026-12-06-1700/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "Which natural Basman's move gets mated in one? Pause and find it before the answer.\n👇 Comment your move before you look at the answer.\n♟ Mayfield vs Trinks · 1959 · Basman's Defense\nOpening trap: Before you move: what checks and captures does my opponent get?\nFollow @PnoyChess for a new chess lesson every day.\nMoves from 700 Opening Traps (Bill Wall, Chessable); the course's notes are not used.\n#chess #chesstraps #checkmate #chessopenings\n\n.\n.\n.\nAnswer: 2... f5 3. Qh5#",
+    "key": "Mayfield vs Trinks · 1959 · Basman's Defense",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "Which natural Basman's move gets mated in one? Pause and find it before the answer.\n\n♟ Mayfield vs Trinks · 1959 · Basman's Defense\nOpening trap: Before you move: what checks and captures does my opponent get?\nMoves from 700 Opening Traps (Bill Wall, Chessable); the course's notes are not used.\nAnswer: 2... f5 3. Qh5#\n\n#chess",
+    "key": "Mayfield vs Trinks · 1959 · Basman's Defense",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "034462488e709bac4dc01b08122896f23136a4e9a18c5719f51432d05ed76b01"
   },
   {
    "day": "2026-12-06",
