@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T10:01:13.856Z",
+ "pcAt": "2026-12-05T10:04:38.162Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -104,13 +104,13 @@
    "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1800/book-pin.mp4",
    "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1800/cover.jpg",
    "ig": {
-    "post": true,
+    "post": false,
     "caption": "One rook move and the queen can't escape. ♜\n♟ Chess puzzle book · The Pin\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nFollow @PnoyChess for a new chess lesson every day at 6 pm.\n#chess #chesspuzzle #chesstactics #pin\n\n.\n.\n.\nAnswer: 1. Rc8! pins the queen to the king. 1...Qxc8 2. Qxc8+, or as in the game 1...Rd1+ 2. Kb2 Rd2 3. Rxd8+ and White wins the queen.",
     "key": "Chess puzzle book · The Pin",
     "thumbOffsetMs": 1000
    },
    "threads": {
-    "post": true,
+    "post": false,
     "text": "One rook move and the queen can't escape. ♜\n\n♟ Chess puzzle book · The Pin\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nAnswer: 1. Rc8! pins the queen to the king. 1...Qxc8 2. Qxc8+, or as in the game 1...Rd1+ 2. Kb2 Rd2 3. Rxd8+ and White wins the queen.\n\n#chess",
     "key": "Chess puzzle book · The Pin",
     "topicTag": "chess",
