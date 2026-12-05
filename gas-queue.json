@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-05T00:01:21.291Z",
+ "pcAt": "2026-12-05T00:06:49.984Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -134,6 +134,21 @@
    "src": "8637deec530a3d17355ae935813a1edb756fb04875c7df98954109bd035955bb"
   },
   {
+   "day": "2026-12-05",
+   "slot": "1930",
+   "at": "2026-12-05T19:30:00+08:00",
+   "title": "How did Gukesh lose in 25 moves?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1930/wch26-g6.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-05/1930/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "The World Champion lost in 25 moves. ♟\nGukesh vs Sindarov, World Championship 2026, game 6: one knight move broke White's position open.\n👇 Did you see the knight move coming?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Gukesh #worldchampion #WorldChessChampionship #Sindarov\n\n.\n.\n.\nAnswer: Game 6: Sindarov won with Black in 25 moves, his second win in a row.",
+    "key": "The World Champion lost in 25 moves. ♟",
+    "thumbOffsetMs": 1000
+   },
+   "src": "cf4638c087c5a4a1b63ff29da09844245e4b8f838317622beacdb24885e07394"
+  },
+  {
    "day": "2026-12-06",
    "slot": "1115",
    "at": "2026-12-06T11:15:00+08:00",
@@ -213,6 +228,65 @@
     "thumbOffsetMs": 1000
    },
    "src": "81644c6faee036d9a11268088dc53de4a8ed1098148126dffae0cb4b9066e88b"
+  },
+  {
+   "day": "2026-12-07",
+   "slot": "1115",
+   "at": "2026-12-07T11:15:00+08:00",
+   "title": "The Chess Ninja vs Chuck Morris",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1115/chess-ninja-battle4.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1115/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "His roundhouse splits mountains. The Ninja brings... one pawn. 🥷♟\nTHE CHESS NINJA · Battle 4 of 5 · vs Chuck Morris\nEven a pawn can become a legend.\nAI-generated parody: invented characters, not real people.\nFollow @PnoyChess for a new chess battle every day.\n#chess #chesshistory #kungfu #chessninja #pawn",
+    "key": "His roundhouse splits mountains. The Nin",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "His roundhouse splits mountains. The Ninja brings... one pawn. 🥷♟\n\nTHE CHESS NINJA · Battle 4 of 5 · vs Chuck Morris\nEven a pawn can become a legend.\nAI-generated parody: invented characters, not real people.\n\n#chess",
+    "key": "His roundhouse splits mountains. The Nin",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "2ceb89e2d262aee952e9dd6f02efb40c80a12467f679e87a68ed6457e56f78b7"
+  },
+  {
+   "day": "2026-12-07",
+   "slot": "1800",
+   "at": "2026-12-07T18:00:00+08:00",
+   "title": "En Passant Explained: Have you seen this rule?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1800/book-en-passant.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1800/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "The chess rule most beginners think is a bug. ♟\n♟ Chess puzzle book · En Passant\nLet the pieces explain it.\n👇 Comment your answer before the reveal.\nFollow @PnoyChess for a new chess lesson every day at 6 pm.\n#chess #chesspuzzle #chesstactics #chessrules #enpassant\n\n.\n.\n.\nAnswer: The rule: a pawn that moves two squares and lands beside an enemy pawn can be taken as if it moved one, but only on the very next move. Here: 1. e4 Nf6 2. e5 d5 3. exd6 en passant.",
+    "key": "Chess puzzle book · En Passant",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "The chess rule most beginners think is a bug. ♟\n\n♟ Chess puzzle book · En Passant\nLet the pieces explain it.\n👇 Comment your answer before the reveal.\nAnswer: The rule: a pawn that moves two squares and lands beside an enemy pawn can be taken as if it moved one, but only on the very next move. Here: 1. e4 Nf6 2. e5 d5 3. exd6 en passant.\n\n#chess",
+    "key": "Chess puzzle book · En Passant",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "b611eb52d355e8955ff4e25b6a8ca55d802b53916517b1a0cd127711442ebe55"
+  },
+  {
+   "day": "2026-12-07",
+   "slot": "1930",
+   "at": "2026-12-07T19:30:00+08:00",
+   "title": "Why does White move first?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1930/white-first.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-07/1930/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "It wasn't always the rule. ♔\n👇 Did you know Black used to move first?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #chessfacts #chesstok\n\n.\n.\n.\nAnswer: By about 1862 books showed White moving first in every game; in 1889 Steinitz called it the rule.",
+    "key": "It wasn't always the rule. ♔",
+    "thumbOffsetMs": 1000
+   },
+   "src": "d590448c66f108d83cd2de18ddd41538eed1bf785c245b0224013f37af685232"
   }
  ]
 }
