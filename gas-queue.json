@@ -1,0 +1,244 @@
+{
+ "v": 1,
+ "pcAt": "2026-12-11T23:46:34.814Z",
+ "gasLive": true,
+ "graceMin": 15,
+ "pcFreshMin": 45,
+ "graph": "v26.0",
+ "igUserId": "17841434973631446",
+ "note": "Written by Mark's PC (chess/publisher/gas-queue.mjs) for the Google poster (tools/gas-poster). Approved reels only.",
+ "slots": [
+  {
+   "day": "2026-12-12",
+   "slot": "1300",
+   "at": "2026-12-12T13:00:00+08:00",
+   "title": "Bird's Smothered Mate in 3D: Henry Bird vs an amateur (1869)",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1300/famous-bird-nn-3d.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1300/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "Black makes a new queen and still loses. ♟\n♟ Bird's Smothered Mate · Henry Bird vs an amateur · 1869\nWatch for 8. Qxh4!! and the checkmate that follows.\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #checkmate #chessgame #bird",
+    "key": "Bird's Smothered Mate · Henry Bird vs an amateur · 1869",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "Black makes a new queen and still loses. ♟\n\n♟ Bird's Smothered Mate · Henry Bird vs an amateur · 1869\nWatch for 8. Qxh4!! and the checkmate that follows.\n\n#chess",
+    "key": "Bird's Smothered Mate · Henry Bird vs an amateur · 1869",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "5012333673f92a665ac6dd03d40870dccb5a8552315041a89355b6a12ed9d837",
+   "coverSrc": "famous-bird-nn-3d-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-12",
+   "slot": "1800",
+   "at": "2026-12-12T18:00:00+08:00",
+   "title": "The Discovered Attack: Can you find Fischer's hidden attacker?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1800/book-discovered-attack.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1800/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "His bishop was attacked. He moved it with check instead. ♛\n♟ Chess puzzle book · Discovered Attack\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nFollow @PnoyChess for a new chess lesson every day at 6 pm.\n#chess #chesspuzzle #chesstactics #discoveredattack\n\n.\n.\n.\nAnswer: 1...Bxh2+! uncovers the queen on d8. After 2.Nxh2 (2.Kxh2 or 2.Kh1 change nothing) 2...Qxd3 Black wins White's queen. (1...Bxc5 saves the bishop but is only about equal.)",
+    "key": "Chess puzzle book · Discovered Attack",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "His bishop was attacked. He moved it with check instead. ♛\n\n♟ Chess puzzle book · Discovered Attack\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nAnswer: 1...Bxh2+! uncovers the queen on d8. After 2.Nxh2 (2.Kxh2 or 2.Kh1 change nothing) 2...Qxd3 Black wins White's queen. (1...Bxc5 saves the bishop but is only about equal.)\n\n#chess",
+    "key": "Chess puzzle book · Discovered Attack",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "524e86a8befb240051f1b211763253df5feddca429f89333347c9dc7a49a86a6",
+   "coverSrc": "book-discovered-attack-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-12",
+   "slot": "2000",
+   "at": "2026-12-12T20:00:00+08:00",
+   "title": "Torre beats Karpov (1976)",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/2000/flow-torre-karpov-1976.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/2000/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "In 1976 in Manila, a Filipino grandmaster shocked the chess world.\n👇 Who is your favorite Filipino chess player of all time?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Karpov #EugenioTorre #grandmaster #ChessPH\n\n.\n.\n.\nAnswer: Eugenio Torre defeated reigning World Champion Anatoly Karpov in Manila 1976—an unforgettable moment for Philippine chess.",
+    "key": "In 1976 in Manila, a Filipino grandmaste",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "In 1976 in Manila, a Filipino grandmaster shocked the chess world.\n\n👇 Who is your favorite Filipino chess player of all time?\nAnswer: Eugenio Torre defeated reigning World Champion Anatoly Karpov in Manila 1976—an unforgettable moment for Philippine chess.\n\n#chess",
+    "key": "In 1976 in Manila, a Filipino grandmaste",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "b36c8e4161db05fc1a1429ff4511f60f73f1d2eb95cc3044fe9a4fcfa064a309",
+   "coverSrc": "flow-torre-karpov-1976-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "0900",
+   "at": "2026-12-13T09:00:00+08:00",
+   "title": "Why is f7 the weak square?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/0900/12-13-0900-the-fried-liver-attack.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/0900/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "White gives a whole knight. Black's king never gets home. 🔥\n👇 Have you ever been fried on f7?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #friedliver #chesstraps #italiangame #chesstok\n\n.\n.\n.\nAnswer: The Fried Liver trap: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7! Kxf7 7.Qf3+ Ke6 8.Nc3 Nd4 9.Bxd5+ Ke7?? 10.Qf7+ Kd6 11.Ne4#. The calm way: 9...Kd6. Even calmer: 5...Na5, hitting the bishop.",
+    "key": "White gives a whole knight. Black's king",
+    "thumbOffsetMs": 1000
+   },
+   "src": "5942de20f4782aedd12e51ad2ca513ce532b072b11655a27896455b54eb637c7",
+   "coverSrc": "12-13-0900-the-fried-liver-attack-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "1030",
+   "at": "2026-12-13T10:30:00+08:00",
+   "title": "The ICBM Gambit trap",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1030/flow-icbm-gambit.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1030/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "They call it the Intercontinental Ballistic Missile Gambit for a reason.\n👇 Have you ever landed the ICBM Gambit in a real game?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesstrap #icbmgambit\n\n.\n.\n.\nAnswer: After 1.e4 d5 2.Nf3 dxe4 3.Ng5 Nf6 4.d3 exd3 5.Bxd3 h6?? 6.Nxf7! Kxf7 7.Bg6+! wins the queen!",
+    "key": "They call it the Intercontinental Ballis",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "They call it the Intercontinental Ballistic Missile Gambit for a reason.\n\n👇 Have you ever landed the ICBM Gambit in a real game?\nAnswer: After 1.e4 d5 2.Nf3 dxe4 3.Ng5 Nf6 4.d3 exd3 5.Bxd3 h6?? 6.Nxf7! Kxf7 7.Bg6+! wins the queen!\n\n#chess",
+    "key": "They call it the Intercontinental Ballis",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "10265aea4c94a6c161b3d90808c71eb0f46276cbb3ee28e67a075ce488311f10",
+   "coverSrc": "flow-icbm-gambit-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "1300",
+   "at": "2026-12-13T13:00:00+08:00",
+   "title": "Pillsbury's Mate in 3D: Harry Nelson Pillsbury vs Charles Newman (1900)",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1300/famous-pillsbury-newman-3d.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1300/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "The mate named after him. ♟\n♟ Pillsbury's Mate · Harry Nelson Pillsbury vs Charles Newman · 1900\nWatch for the finish: 21. Rxg4#.\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #chessgame #pillsbury #newman",
+    "key": "Pillsbury's Mate · Harry Nelson Pillsbury vs Charles Newman · 19",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "The mate named after him. ♟\n\n♟ Pillsbury's Mate · Harry Nelson Pillsbury vs Charles Newman · 1900\nWatch for the finish: 21. Rxg4#.\n\n#chess",
+    "key": "Pillsbury's Mate · Harry Nelson Pillsbury vs Charles Newman · 19",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "a30c96ece85f6a28f58bfb5b2895a45e7cbd74866b9c8848cbddd3faa8b69aa3",
+   "coverSrc": "famous-pillsbury-newman-3d-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "1530",
+   "at": "2026-12-13T15:30:00+08:00",
+   "title": "Is the pinned knight stuck?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1530/12-13-1530-the-elephant-trap-in-the-queen-s-gambit.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1530/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "White grabs a pawn and the queen. Black still wins a piece. 🐘\n👇 Have you ever trusted a pin that wasn't there?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesstraps #queensgambit #elephanttrap #chesstok\n\n.\n.\n.\nAnswer: The Elephant Trap (Queen's Gambit Declined): 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.cxd5 exd5 6.Nxd5?? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8, and Black comes out a minor piece ahead. Line from GM Nigel Davies, Tricks & Traps Vol. 2.",
+    "key": "White grabs a pawn and the queen. Black ",
+    "thumbOffsetMs": 1000
+   },
+   "src": "23eec77703d59119a2dc5f90da6bde78fdd2d742ecd5023ba3a7c58682bcf343",
+   "coverSrc": "12-13-1530-the-elephant-trap-in-the-queen-s-gambit-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "1800",
+   "at": "2026-12-13T18:00:00+08:00",
+   "title": "Caro-Kann Part 1: Should you take the free knight?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1800/book-caro-kann-1.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1800/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "A free knight on e6. Taking it loses in two moves. ♞\n♟ Chess puzzle book · Caro-Kann Part 1\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nFollow @PnoyChess for a new chess lesson every day at 6 pm.\n#chess #chesspuzzle #CaroKann #chesstactics #chessopenings\n\n.\n.\n.\nAnswer: 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Ng5 h6 6.Ne6! Now 6...fxe6?? 7.Qh5+ g6 8.Qxg6# is mate. 6...Qb6! is the answer: 7.Nxf8 Nxf8 and the game is about equal.",
+    "key": "Chess puzzle book · Caro-Kann Part 1",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "A free knight on e6. Taking it loses in two moves. ♞\n\n♟ Chess puzzle book · Caro-Kann Part 1\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nAnswer: 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Ng5 h6 6.Ne6! Now 6...fxe6?? 7.Qh5+ g6 8.Qxg6# is mate. 6...Qb6! is the answer: 7.Nxf8 Nxf8 and the game is about equal.\n\n#chess",
+    "key": "Chess puzzle book · Caro-Kann Part 1",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "3324d48ce95d5b4c1ebbf0e531602e650d62df7d2a4b2a8d0b5d1d492d2e10cf",
+   "coverSrc": "book-caro-kann-1-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "1930",
+   "at": "2026-12-13T19:30:00+08:00",
+   "title": "Why do we say checkmate?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1930/checkmate-word.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1930/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "You've been speaking Persian all along. ♚\n👇 What do you call checkmate in your language?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #checkmate #chesshistory #chesstok\n\n.\n.\n.\nAnswer: Checkmate comes from the Persian 'shah mat': 'the king is helpless' (some say 'the king is dead').",
+    "key": "You've been speaking Persian all along. ",
+    "thumbOffsetMs": 1000
+   },
+   "src": "04e67950e91e80811abb352504886284ea297a359c5ae7efa4b1128fcf1b6f25",
+   "coverSrc": "checkmate-word-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "2000",
+   "at": "2026-12-13T20:00:00+08:00",
+   "title": "How Mikhail Tal scared rivals",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/2000/flow-tal-bluff-psychology.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/2000/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "Even when Tal's sacrifice wasn't sound, grandmasters still lost to it.\n👇 Do you prefer playing wild sacrifices or solid positional chess?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #MikhailTal #grandmaster #chesspsychology\n\n.\n.\n.\nAnswer: Tal famously said: 'You must take your opponent into a deep dark forest where 2+2=5, and the path leading out is only wide enough for one.'",
+    "key": "Even when Tal's sacrifice wasn't sound, ",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "Even when Tal's sacrifice wasn't sound, grandmasters still lost to it.\n\n👇 Do you prefer playing wild sacrifices or solid positional chess?\nAnswer: Tal famously said: 'You must take your opponent into a deep dark forest where 2+2=5, and the path leading out is only wide enough for one.'\n\n#chess",
+    "key": "Even when Tal's sacrifice wasn't sound, ",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "faa36196848d8d2890cf74ec12f3cfba6eab90b925b5dfefaf14c897b7b80d60",
+   "coverSrc": "flow-tal-bluff-psychology-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-14",
+   "slot": "1030",
+   "at": "2026-12-14T10:30:00+08:00",
+   "title": "The fake chess robot (1770)",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-14/1030/flow-mechanical-turk.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-14/1030/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "In 1770, a wooden robot beat almost everyone—until the secret came out.\n👇 Would you have figured out the secret behind the Mechanical Turk?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #mechanicalturk\n\n.\n.\n.\nAnswer: A human chess master was hidden inside the cabinet using magnets to see every move!",
+    "key": "In 1770, a wooden robot beat almost ever",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "In 1770, a wooden robot beat almost everyone—until the secret came out.\n\n👇 Would you have figured out the secret behind the Mechanical Turk?\nAnswer: A human chess master was hidden inside the cabinet using magnets to see every move!\n\n#chess",
+    "key": "In 1770, a wooden robot beat almost ever",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "3f5421e7355266d109a9d8c6dd17c8981242bc4b83b4e48427986bde79f8e117",
+   "coverSrc": "flow-mechanical-turk-drawn-cover.jpg"
+  }
+ ]
+}
