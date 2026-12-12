@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-12T00:30:16.935Z",
+ "pcAt": "2026-12-12T00:33:08.270Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -8,75 +8,6 @@
  "igUserId": "17841434973631446",
  "note": "Written by Mark's PC (chess/publisher/gas-queue.mjs) for the Google poster (tools/gas-poster). Approved reels only.",
  "slots": [
-  {
-   "day": "2026-12-12",
-   "slot": "1300",
-   "at": "2026-12-12T13:00:00+08:00",
-   "title": "Bird's Smothered Mate in 3D: Henry Bird vs an amateur (1869)",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1300/famous-bird-nn-3d.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1300/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "Black makes a new queen and still loses. ♟\n♟ Bird's Smothered Mate · Henry Bird vs an amateur · 1869\nWatch for 8. Qxh4!! and the checkmate that follows.\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #checkmate #chessgame #bird",
-    "key": "Bird's Smothered Mate · Henry Bird vs an amateur · 1869",
-    "thumbOffsetMs": 1000
-   },
-   "threads": {
-    "post": true,
-    "text": "Black makes a new queen and still loses. ♟\n\n♟ Bird's Smothered Mate · Henry Bird vs an amateur · 1869\nWatch for 8. Qxh4!! and the checkmate that follows.\n\n#chess",
-    "key": "Bird's Smothered Mate · Henry Bird vs an amateur · 1869",
-    "topicTag": "chess",
-    "replyControl": "everyone"
-   },
-   "src": "5012333673f92a665ac6dd03d40870dccb5a8552315041a89355b6a12ed9d837",
-   "coverSrc": "famous-bird-nn-3d-drawn-cover.jpg"
-  },
-  {
-   "day": "2026-12-12",
-   "slot": "1800",
-   "at": "2026-12-12T18:00:00+08:00",
-   "title": "The Discovered Attack: Can you find Fischer's hidden attacker?",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1800/book-discovered-attack.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1800/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "His bishop was attacked. He moved it with check instead. ♛\n♟ Chess puzzle book · Discovered Attack\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nFollow @PnoyChess for a new chess lesson every day at 6 pm.\n#chess #chesspuzzle #chesstactics #discoveredattack\n\n.\n.\n.\nAnswer: 1...Bxh2+! uncovers the queen on d8. After 2.Nxh2 (2.Kxh2 or 2.Kh1 change nothing) 2...Qxd3 Black wins White's queen. (1...Bxc5 saves the bishop but is only about equal.)",
-    "key": "Chess puzzle book · Discovered Attack",
-    "thumbOffsetMs": 1000
-   },
-   "threads": {
-    "post": true,
-    "text": "His bishop was attacked. He moved it with check instead. ♛\n\n♟ Chess puzzle book · Discovered Attack\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nAnswer: 1...Bxh2+! uncovers the queen on d8. After 2.Nxh2 (2.Kxh2 or 2.Kh1 change nothing) 2...Qxd3 Black wins White's queen. (1...Bxc5 saves the bishop but is only about equal.)\n\n#chess",
-    "key": "Chess puzzle book · Discovered Attack",
-    "topicTag": "chess",
-    "replyControl": "everyone"
-   },
-   "src": "524e86a8befb240051f1b211763253df5feddca429f89333347c9dc7a49a86a6",
-   "coverSrc": "book-discovered-attack-drawn-cover.jpg"
-  },
-  {
-   "day": "2026-12-12",
-   "slot": "2000",
-   "at": "2026-12-12T20:00:00+08:00",
-   "title": "Torre beats Karpov (1976)",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/2000/flow-torre-karpov-1976.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/2000/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "In 1976 in Manila, a Filipino grandmaster shocked the chess world.\n👇 Who is your favorite Filipino chess player of all time?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Karpov #EugenioTorre #grandmaster #ChessPH\n\n.\n.\n.\nAnswer: Eugenio Torre defeated reigning World Champion Anatoly Karpov in Manila 1976—an unforgettable moment for Philippine chess.",
-    "key": "In 1976 in Manila, a Filipino grandmaste",
-    "thumbOffsetMs": 1000
-   },
-   "threads": {
-    "post": true,
-    "text": "In 1976 in Manila, a Filipino grandmaster shocked the chess world.\n\n👇 Who is your favorite Filipino chess player of all time?\nAnswer: Eugenio Torre defeated reigning World Champion Anatoly Karpov in Manila 1976—an unforgettable moment for Philippine chess.\n\n#chess",
-    "key": "In 1976 in Manila, a Filipino grandmaste",
-    "topicTag": "chess",
-    "replyControl": "everyone"
-   },
-   "src": "b36c8e4161db05fc1a1429ff4511f60f73f1d2eb95cc3044fe9a4fcfa064a309",
-   "coverSrc": "flow-torre-karpov-1976-drawn-cover.jpg"
-  },
   {
    "day": "2026-12-13",
    "slot": "0900",
