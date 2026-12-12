@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-12T09:24:09.069Z",
+ "pcAt": "2026-12-12T09:30:17.245Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -69,6 +69,22 @@
    },
    "src": "a30c96ece85f6a28f58bfb5b2895a45e7cbd74866b9c8848cbddd3faa8b69aa3",
    "coverSrc": "famous-pillsbury-newman-3d-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-13",
+   "slot": "1530",
+   "at": "2026-12-13T15:30:00+08:00",
+   "title": "Is the pinned knight stuck?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1530/12-13-1530-the-elephant-trap-in-the-queen-s-gambit.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1530/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "White grabs a pawn and the queen. Black still wins a piece. 🐘\n👇 Have you ever trusted a pin that wasn't there?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesstraps #queensgambit #elephanttrap #chesstok\n\n.\n.\n.\nAnswer: The Elephant Trap (Queen's Gambit Declined): 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.cxd5 exd5 6.Nxd5?? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8, and Black comes out a minor piece ahead. Line from GM Nigel Davies, Tricks & Traps Vol. 2.",
+    "key": "White grabs a pawn and the queen. Black ",
+    "thumbOffsetMs": 1000
+   },
+   "src": "70d8a64b8509cc571bbb1430bc45307fe49bc9a2a8e81fc95ece26129822b3ec",
+   "coverSrc": "12-13-1530-the-elephant-trap-in-the-queen-s-gambit-drawn-cover.jpg"
   },
   {
    "day": "2026-12-13",
