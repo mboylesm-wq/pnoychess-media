@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-12T07:15:46.989Z",
+ "pcAt": "2026-12-12T07:18:45.411Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -85,45 +85,6 @@
    },
    "src": "23eec77703d59119a2dc5f90da6bde78fdd2d742ecd5023ba3a7c58682bcf343",
    "coverSrc": "12-13-1530-the-elephant-trap-in-the-queen-s-gambit-drawn-cover.jpg"
-  },
-  {
-   "day": "2026-12-13",
-   "slot": "1800",
-   "at": "2026-12-13T18:00:00+08:00",
-   "title": "Caro-Kann Part 1: Should you take the free knight?",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1800/book-caro-kann-1.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1800/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "A free knight on e6. Taking it loses in two moves. ♞\n♟ Chess puzzle book · Caro-Kann Part 1\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nFollow @PnoyChess for a new chess lesson every day at 6 pm.\n#chess #chesspuzzle #CaroKann #chesstactics #chessopenings\n\n.\n.\n.\nAnswer: 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Ng5 h6 6.Ne6! Now 6...fxe6?? 7.Qh5+ g6 8.Qxg6# is mate. 6...Qb6! is the answer: 7.Nxf8 Nxf8 and the game is about equal.",
-    "key": "Chess puzzle book · Caro-Kann Part 1",
-    "thumbOffsetMs": 1000
-   },
-   "threads": {
-    "post": true,
-    "text": "A free knight on e6. Taking it loses in two moves. ♞\n\n♟ Chess puzzle book · Caro-Kann Part 1\nPause, find the move, then let the pieces explain it.\n👇 Comment your answer before the reveal.\nAnswer: 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Ng5 h6 6.Ne6! Now 6...fxe6?? 7.Qh5+ g6 8.Qxg6# is mate. 6...Qb6! is the answer: 7.Nxf8 Nxf8 and the game is about equal.\n\n#chess",
-    "key": "Chess puzzle book · Caro-Kann Part 1",
-    "topicTag": "chess",
-    "replyControl": "everyone"
-   },
-   "src": "3324d48ce95d5b4c1ebbf0e531602e650d62df7d2a4b2a8d0b5d1d492d2e10cf",
-   "coverSrc": "book-caro-kann-1-drawn-cover.jpg"
-  },
-  {
-   "day": "2026-12-13",
-   "slot": "1930",
-   "at": "2026-12-13T19:30:00+08:00",
-   "title": "Why do we say checkmate?",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1930/checkmate-word.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-13/1930/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "You've been speaking Persian all along. ♚\n👇 What do you call checkmate in your language?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #checkmate #chesshistory #chesstok\n\n.\n.\n.\nAnswer: Checkmate comes from the Persian 'shah mat': 'the king is helpless' (some say 'the king is dead').",
-    "key": "You've been speaking Persian all along. ",
-    "thumbOffsetMs": 1000
-   },
-   "src": "04e67950e91e80811abb352504886284ea297a359c5ae7efa4b1128fcf1b6f25",
-   "coverSrc": "checkmate-word-drawn-cover.jpg"
   },
   {
    "day": "2026-12-13",
