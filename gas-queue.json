@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-12T02:43:57.366Z",
+ "pcAt": "2026-12-12T02:45:44.371Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -8,6 +8,29 @@
  "igUserId": "17841434973631446",
  "note": "Written by Mark's PC (chess/publisher/gas-queue.mjs) for the Google poster (tools/gas-poster). Approved reels only.",
  "slots": [
+  {
+   "day": "2026-12-12",
+   "slot": "1300",
+   "at": "2026-12-12T13:00:00+08:00",
+   "title": "Bird's Smothered Mate in 3D: Henry Bird vs an amateur (1869)",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1300/famous-bird-nn-3d.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-12/1300/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "Black makes a new queen and still loses. ♟\n♟ Bird's Smothered Mate · Henry Bird vs an amateur · 1869\nWatch for 8. Qxh4!! and the checkmate that follows.\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshistory #checkmate #chessgame #bird",
+    "key": "Bird's Smothered Mate · Henry Bird vs an amateur · 1869",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "Black makes a new queen and still loses. ♟\n\n♟ Bird's Smothered Mate · Henry Bird vs an amateur · 1869\nWatch for 8. Qxh4!! and the checkmate that follows.\n\n#chess",
+    "key": "Bird's Smothered Mate · Henry Bird vs an amateur · 1869",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "ef105e44add26ee4ae71c3ff517b42bbdec38872865b42ba38b71cc758d04c36",
+   "coverSrc": "famous-bird-nn-3d-drawn-cover.jpg"
+  },
   {
    "day": "2026-12-13",
    "slot": "0900",
