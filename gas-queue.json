@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-19T05:44:51.841Z",
+ "pcAt": "2026-12-19T06:11:47.546Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -368,6 +368,38 @@
   },
   {
    "day": "2026-12-21",
+   "slot": "1230",
+   "at": "2026-12-21T12:30:00+08:00",
+   "title": "Why did the bishop die on h7?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1230/12-21-1230-benini-vs-arturo-reggio-1911.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1230/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "A bishop gave his life on h7. Sixteen moves later the queen mated on the same square. ♝\n👇 Would you have taken the pawn on f4?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #checkmate #chesstactics #frenchdefence #chesshistory\n\n.\n.\n.\nAnswer: Benini vs Arturo Reggio, Rome 1911: 1.e4 e6 2.d4 d5 3.Nc3 Nf6 4.e5 Nfd7 5.Nf3 c5 6.Be3 cxd4 7.Bxd4 Nc6 8.Bb5 Be7 9.Qd2 O-O 10.Ne2 Qc7 11.c3 Ndxe5 12.Nxe5 Nxe5 13.f4 Nc6 14.O-O Nxd4 15.cxd4 Qb6 16.Bd3 f5 17.Kh1 Bf6 18.Rf3 Bxd4 19.Bxf5 Qxb2 20.Bxh7+ Kxh7 21.Qd3+ Kg8 22.Rb1 Qxa2 23.Nxd4 Qc4 24.Qe3 Rf6 25.g4 b6 26.g5 Rf7 27.Rc1 Qa4 28.Rh3 e5 29.g6 Rxf4? (29...Rc7 keeps Black in the game) 30.Rh8+! Kxh8 31.Rxc8+! (31.Qh3+? Bxh3) Rxc8 32.Qh3+ Kg8 33.Qxc8+ Rf8 34.Qe6+ Kh8 35.Qh3+ Kg8 36.Qh7# 1-0. Why not 19.Nxd4? 19...Qxd4, the bishop on d3 blocks White's queen.",
+    "key": "A bishop gave his life on h7. Sixteen mo",
+    "thumbOffsetMs": 1000
+   },
+   "src": "eb7e1d01f965f4946187f13b4207cb60102b34b9f4760d18dc5e35dd1c6356dc",
+   "coverSrc": "12-21-1230-benini-vs-arturo-reggio-1911-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-21",
+   "slot": "1500",
+   "at": "2026-12-21T15:00:00+08:00",
+   "title": "1 Knight, 10,000 Squares",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/idea-10-knights-journey/idea-10-knights-journey.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/idea-10-knights-journey/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "1 knight. A 100x100 board. Every square exactly once, never the same square twice. ♞\nIt follows a 200-year-old rule: always jump to the square with the fewest ways out. Watch the picture it draws.\nDid you know a knight could do this? 👇\nFollow @PnoyChess for a new chess lesson every day.\n#chess #knightstour #satisfying\nMusic: original score by PnoyChess",
+    "key": "1 knight. A 100x100 board. Every square ",
+    "thumbOffsetMs": 1000
+   },
+   "src": "c2182635c3a77d80b8260c71f67fc7791c41443edd3de59d08704c7843b2912e",
+   "coverSrc": "frame:1"
+  },
+  {
+   "day": "2026-12-21",
    "slot": "1700",
    "at": "2026-12-21T17:00:00+08:00",
    "title": "How long for a queen to eat 1000 pawns?",
@@ -411,6 +443,22 @@
    },
    "src": "89d1b53b2727935e198c2b08d4ab1b38f8fd9d6f7699a6aaec241a86d17e9f32",
    "coverSrc": "12-21-1800-bishop-pair-vs-knight-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-21",
+   "slot": "1930",
+   "at": "2026-12-21T19:30:00+08:00",
+   "title": "Why give away two pawns?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1930/12-21-1930-danish-gambit.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1930/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "White gives away two pawns. Two bishops come flying. ♝♝\n👇 Would you take both pawns as Black?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesstrap #openingtrap #danishgambit\n\n.\n.\n.\nAnswer: Danish Gambit trap: 1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Bc5? 6. Bxg7! Qg5 7. Bxh8 Qxg2 8. Qf3 and White is a rook up for two pawns. Not 6. Bxf7+? Kxf7. The calm way for Black: 5...d5!, giving one pawn back.",
+    "key": "White gives away two pawns. Two bishops ",
+    "thumbOffsetMs": 1000
+   },
+   "src": "ed4b566aeeb7074e26f8e9bc3d96d5ac88862658611f45a279f367b6c8b2d772",
+   "coverSrc": "12-21-1930-danish-gambit-drawn-cover.jpg"
   }
  ]
 }
