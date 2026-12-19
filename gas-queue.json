@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-19T06:32:14.932Z",
+ "pcAt": "2026-12-19T06:41:30.768Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -397,6 +397,22 @@
    },
    "src": "c2182635c3a77d80b8260c71f67fc7791c41443edd3de59d08704c7843b2912e",
    "coverSrc": "frame:1"
+  },
+  {
+   "day": "2026-12-21",
+   "slot": "1530",
+   "at": "2026-12-21T15:30:00+08:00",
+   "title": "Would you take the bishop?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1530/12-21-1530-the-puzzle-that-tells-your-rating.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1530/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "The natural move loses. The winning move takes nothing. ♞\n👇 Be honest: did you take the bishop?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #checkmate #chesspuzzle #chesstactics\n\n.\n.\n.\nAnswer: White to play (from 1001 Brilliant Ways to Checkmate). The natural 1.gxh5? opens the g-file: 1...Qxg5+! 2.Qxg5+ Kxg5 and Black is the exchange up with the f7 bishop hanging. The winner is the quiet 1.Ne6!! (clearance: the knight leaves g5 for the pawn and still guards it, threatening 2.g5#): 1...Rxf7 2.g5+ Qxg5+ 3.Qxg5#. And if 1...Qxh4 (taking the queen), 2.Bg7#.",
+    "key": "The natural move loses. The winning move",
+    "thumbOffsetMs": 1000
+   },
+   "src": "00c3625abd2cc3e54e12300f93be5a0277156f72dc0a91cf756a8908dc6ce572",
+   "coverSrc": "12-21-1530-the-puzzle-that-tells-your-rating-drawn-cover.jpg"
   },
   {
    "day": "2026-12-21",
