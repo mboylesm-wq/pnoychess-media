@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-19T09:23:19.785Z",
+ "pcAt": "2026-12-19T09:26:02.614Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -163,6 +163,29 @@
    },
    "src": "2d994f88629fbf5fff8632dd045c84938fb35f568a4cfcef3416000512609f6b",
    "coverSrc": "12-20-1230-jeroen-piket-vs-garry-kasparov-tilburg-1-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-20",
+   "slot": "1300",
+   "at": "2026-12-20T13:00:00+08:00",
+   "title": "Capablanca: Learn More From a Loss Than a Win (1938)",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-20/1300/capablanca-learn-from-loss.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-20/1300/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "“You may learn much more from a game you lose than from a game you win.” — José Raúl Capablanca\nIn 1938, Botvinnik unleashed 30. Ba3!! and 31. Nh5+!! against the Cuban legend.\n👇 What is the toughest loss that taught you the most in chess?\n(AI recreation of Capablanca portrait and voice)\nFollow @PnoyChess for a new chess lesson every day.\n#chess #Capablanca #Botvinnik #chesshistory #chesslegends\n\n.\n.\n.\nAnswer: The double sacrifice 30. Ba3!! and 31. Nh5+!! from AVRO 1938 is still one of the greatest combinations in chess history.",
+    "key": "“You may learn much more from a game you",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "“You may learn much more from a game you lose than from a game you win.” — José Raúl Capablanca\n\nIn 1938, Botvinnik unleashed 30. Ba3!! and 31. Nh5+!! against the Cuban legend.\n👇 What is the toughest loss that taught you the most in chess?\n(AI recreation of Capablanca portrait and voice)\nAnswer: The double sacrifice 30. Ba3!! and 31. Nh5+!! from AVRO 1938 is still one of the greatest combinations in chess history.\n\n#chess",
+    "key": "“You may learn much more from a game you",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "ec76c49dab1992ad0f0fc33f04527d8f73a06613739798c79565f22867d31e5e",
+   "coverSrc": "capablanca-learn-from-loss-cover.jpg"
   },
   {
    "day": "2026-12-20",
