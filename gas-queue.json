@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-19T04:33:10.696Z",
+ "pcAt": "2026-12-19T04:53:56.873Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -342,6 +342,75 @@
    },
    "src": "b422cc7e1fe328d7a6afcf1e5f2f7ecc6c3243ab3036488bf37d789c422477e0",
    "coverSrc": "flow-menchik-thomas-1932-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-21",
+   "slot": "1115",
+   "at": "2026-12-21T11:15:00+08:00",
+   "title": "1 FULL ARMY vs 80 PAWNS",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1115/battle-2026-12-21-1a-vs-80p.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1115/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "1 FULL ARMY vs 80 PAWNS. Who wins? ⚔️\nOne full army against 80 pawns... Every move follows real chess rules. The full army won in 324 moves.\nWhich battle should we run next? Tell us below 👇\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chessbattle #fullarmy #pawn\nMusic: original score by PnoyChess",
+    "key": "1 FULL ARMY vs 80 PAWNS. Who wins? ⚔️",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "1 FULL ARMY vs 80 PAWNS. Who wins? ⚔️\n\nOne full army against 80 pawns... Every move follows real chess rules. The full army won in 324 moves.\nWhich battle should we run next? Tell us below 👇\nMusic: original score by PnoyChess\n\n#chess",
+    "key": "1 FULL ARMY vs 80 PAWNS. Who wins? ⚔️",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "534f226d8a1cf372829a5d13a0fa3c858a318d79e1aa4bafbd0573cda75ebea1",
+   "coverSrc": "battle-2026-12-21-1a-vs-80p-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-21",
+   "slot": "1700",
+   "at": "2026-12-21T17:00:00+08:00",
+   "title": "How long for a queen to eat 1000 pawns?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1700/bully-queen-eats-1000-pawns.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1700/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "How long would it take one queen to eat 1000 pawns? 👸🍽️\n8 directions. All of them are lunch. Every move is a real queen move.\nWhich piece should eat next? Tell us below 👇\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshumor #chessmemes\nMusic: original score by PnoyChess",
+    "key": "How long would it take one queen to eat ",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "How long would it take one queen to eat 1000 pawns? 👸🍽️\n\n8 directions. All of them are lunch. Every move is a real queen move.\nWhich piece should eat next? Tell us below 👇\nMusic: original score by PnoyChess\n\n#chess",
+    "key": "How long would it take one queen to eat ",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "0092640093ed3d1c358d3a65b59628d28b08940423204dfbed9c89959a67ac55",
+   "coverSrc": "bully-queen-eats-1000-pawns-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-21",
+   "slot": "1800",
+   "at": "2026-12-21T18:00:00+08:00",
+   "title": "Two Bishops or a Knight?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1800/12-21-1800-bishop-pair-vs-knight.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/1800/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "A viewer on Threads asked us to test the bishop pair vs a knight in open and locked centers — and swap colors. ⚔️\n👇 Which would you rather play: two bishops or a knight on an outpost?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chessstrategy #bishoppair #knightoutpost #chesslesson\n\n.\n.\n.\nAnswer: Requested by @odichess.openings on Threads! We played four equal setups: Open Center (White BB vs Black BN, then swapped) and Locked Center (c4-d5-e4 vs c5-d6-e5, both colors). Open center: the bishop pair held the edge from move one. Locked center: the knight side held dead equality in both colors, because whenever the knight jumped onto a pawn-safe outpost like f3+, the bishop pair gave up a bishop on the spot to trade it off.",
+    "key": "A viewer on Threads asked us to test the",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "A viewer on Threads asked us to test the bishop\n\nAnswer: Requested by @odichess.openings on Threads! We played four equal setups: Open Center (White BB vs Black BN, then swapped) and Locked Center (c4-d5-e4 vs c5-d6-e5, both colors). Open center: the bishop pair held the edge from move one. Locked center: the knight side held dead equality in both colors, because whenever the knight jumped onto a pawn-safe outpost like f3+, the bishop pair gave up a bishop on the spot to trade it off.\n\n#chess",
+    "key": "A viewer on Threads asked us to test the",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "89d1b53b2727935e198c2b08d4ab1b38f8fd9d6f7699a6aaec241a86d17e9f32",
+   "coverSrc": "12-21-1800-bishop-pair-vs-knight-drawn-cover.jpg"
   }
  ]
 }
