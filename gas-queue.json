@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-19T09:01:27.615Z",
+ "pcAt": "2026-12-19T09:04:36.316Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -69,29 +69,6 @@
    },
    "src": "61fa87d39cf25a62cbdc815a8b5fccd9d81dddb0189dcdd5adf2addcf8e999d1",
    "coverSrc": "battle-remix-1x-vs-30n-drawn-cover.jpg"
-  },
-  {
-   "day": "2026-12-19",
-   "slot": "1700",
-   "at": "2026-12-19T17:00:00+08:00",
-   "title": "Leave me alone, ep 1: 2 rooks vs 1 king",
-   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-19/1700/bully-leave-me-alone-ep1.mp4",
-   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-19/1700/cover.jpg",
-   "ig": {
-    "post": true,
-    "caption": "He just wants to be left alone. The rooks have other plans. 😤\nCheck. Check. Check. 13 checks in a row, and it is NOT a draw.\nEvery move is real chess, worked out by the PC: the bullies take the fastest mate and the king always picks the escape that lasts longest.\nWho gets bullied next? 👇\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesshumor #chessmemes\nMusic: original score by PnoyChess",
-    "key": "He just wants to be left alone. The rook",
-    "thumbOffsetMs": 1000
-   },
-   "threads": {
-    "post": true,
-    "text": "He just wants to be left alone. The rooks have other plans. 😤\n\nCheck. Check. Check. 13 checks in a row, and it is NOT a draw.\nEvery move is real chess, worked out by the PC: the bullies take the fastest mate and the king always picks the escape that lasts longest.\nWho gets bullied next? 👇\nMusic: original score by PnoyChess\n\n#chess",
-    "key": "He just wants to be left alone. The rook",
-    "topicTag": "chess",
-    "replyControl": "everyone"
-   },
-   "src": "ae7040612e444a49742fd07cab70960fa2987f6a137c6c53d5ff3ca1e3546fd2",
-   "coverSrc": "bully-leave-me-alone-ep1-drawn-cover.jpg"
   },
   {
    "day": "2026-12-19",
