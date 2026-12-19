@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-19T11:43:17.673Z",
+ "pcAt": "2026-12-19T11:47:25.108Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -85,13 +85,13 @@
    "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-19/1930/12-19-1930-lazard-gambit.mp4",
    "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-19/1930/cover.jpg",
    "ig": {
-    "post": true,
+    "post": false,
     "caption": "White pushes one pawn to chase a knight. Four moves later the queen is gone. ♞\n👇 Would you have pushed h3?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesstrap #openingtrap #lazardgambit\n\n.\n.\n.\nAnswer: Lazard Gambit: 1. d4 Nf6 2. Nd2 e5 3. dxe5 Ng4 4. h3?? Ne3! and the queen on d1 has no square. 5. fxe3 Qh4+ 6. g3 Qxg3# (checkmate); any other move, 5...Nxd1. The calm way: 4. Ngf3, the knight guards h4.",
     "key": "White pushes one pawn to chase a knight.",
     "thumbOffsetMs": 1000
    },
    "threads": {
-    "post": true,
+    "post": false,
     "text": "White pushes one pawn to chase a knight. Four moves later the queen is gone. ♞\n\n👇 Would you have pushed h3?\nAnswer: Lazard Gambit: 1. d4 Nf6 2. Nd2 e5 3. dxe5 Ng4 4. h3?? Ne3! and the queen on d1 has no square. 5. fxe3 Qh4+ 6. g3 Qxg3# (checkmate); any other move, 5...Nxd1. The calm way: 4. Ngf3, the knight guards h4.\n\n#chess",
     "key": "White pushes one pawn to chase a knight.",
     "topicTag": "chess",
