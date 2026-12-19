@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-19T06:13:28.373Z",
+ "pcAt": "2026-12-19T06:19:39.110Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -459,6 +459,29 @@
    },
    "src": "ed4b566aeeb7074e26f8e9bc3d96d5ac88862658611f45a279f367b6c8b2d772",
    "coverSrc": "12-21-1930-danish-gambit-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-21",
+   "slot": "2000",
+   "at": "2026-12-21T20:00:00+08:00",
+   "title": "How did Fischer go 6-0?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/2000/flow-fischer-larsen-1971.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-21/2000/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "Larsen won Fischer's queen with a rook sacrifice. Then two bishops and one little pawn took over.\n👇 Would you rather have the queen, or the rook and two bishops?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #BobbyFischer #chesssacrifice #bentlarsen #candidates\n\n.\n.\n.\nAnswer: Fischer–Larsen, Denver 1971, game 1: 29...Rxg2+ 30.Kxg2 Qd2+ 31.Kh1 Rxc6 32.Bxc6 Qxc3 33.Rg1+ Kf6 34.Bxa7 g5 35.Bb6 Qxc2 36.a5 Qb2 37.Bd8+ Ke6 38.a6 Qa3 39.Bb7 Qc5 40.Rb1 c3 41.Bb6 1-0",
+    "key": "Larsen won Fischer's queen with a rook s",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "Larsen won Fischer's queen with a rook sacrifice. Then two bishops and one little pawn took over.\n\n👇 Would you rather have the queen, or the rook and two bishops?\nAnswer: Fischer–Larsen, Denver 1971, game 1: 29...Rxg2+ 30.Kxg2 Qd2+ 31.Kh1 Rxc6 32.Bxc6 Qxc3 33.Rg1+ Kf6 34.Bxa7 g5 35.Bb6 Qxc2 36.a5 Qb2 37.Bd8+ Ke6 38.a6 Qa3 39.Bb7 Qc5 40.Rb1 c3 41.Bb6 1-0\n\n#chess",
+    "key": "Larsen won Fischer's queen with a rook s",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "d5737fd076182bad7619d30936e01f64f9c7fd65effcc28a84b9075795b7e483",
+   "coverSrc": "flow-fischer-larsen-1971-drawn-cover.jpg"
   }
  ]
 }
