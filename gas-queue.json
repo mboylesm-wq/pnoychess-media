@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-20T00:01:36.879Z",
+ "pcAt": "2026-12-20T00:13:54.232Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -559,6 +559,75 @@
    },
    "src": "fe00a350848a5b1cfc91373aaed7bb378d3f38677552558507293ba80c5fb8d0",
    "coverSrc": "battle-remix-50n-vs-50b-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-22",
+   "slot": "1230",
+   "at": "2026-12-22T12:30:00+08:00",
+   "title": "Why can't White take her?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1230/12-22-1230-bent-larsen-vs-ljubomir-ljubojevic-milan.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1230/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "Rook attacked. Bishop attacked. He moved his queen instead. ♛\n👇 Would you have found Qf2?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chessgame #queensacrifice #chesstactics #chesshistory\n\n.\n.\n.\nAnswer: Larsen vs Ljubojevic, Milan 1975: 24.Bxd5 Bxd5 25.Ra5 Rc8 26.Na7 Qh4! 27.Qxe5 Qf2!! 0-1. If 28.Rxf2 Rc1+ 29.Rf1 Rxf1#; if 28.Rg1 Qxg2+ 29.Rxg2 Rc1+ 30.Qe1 Rxe1#. Earlier, 27.Nxc8 Qxh2# and 27.h3 Qxh3+ 28.Kg1 Bd4+ 29.Rf2 Qxg2#.",
+    "key": "Rook attacked. Bishop attacked. He moved",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "Rook attacked. Bishop attacked. He moved his queen instead. ♛\n\n👇 Would you have found Qf2?\nAnswer: Larsen vs Ljubojevic, Milan 1975: 24.Bxd5 Bxd5 25.Ra5 Rc8 26.Na7 Qh4! 27.Qxe5 Qf2!! 0-1. If 28.Rxf2 Rc1+ 29.Rf1 Rxf1#; if 28.Rg1 Qxg2+ 29.Rxg2 Rc1+ 30.Qe1 Rxe1#. Earlier, 27.Nxc8 Qxh2# and 27.h3 Qxh3+ 28.Kg1 Bd4+ 29.Rf2 Qxg2#.\n\n#chess",
+    "key": "Rook attacked. Bishop attacked. He moved",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "fb1de2a9f14876d53d06de606ff759b867fa24ab0b6323e2708e29ecc949c356",
+   "coverSrc": "12-22-1230-bent-larsen-vs-ljubomir-ljubojevic-milan-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-22",
+   "slot": "1500",
+   "at": "2026-12-22T15:00:00+08:00",
+   "title": "What If Chess Pieces Were Alive?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/idea-11-pieces-that-are-alive/idea-11-pieces-that-are-alive.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/idea-11-pieces-that-are-alive/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "What if chess pieces were alive? 🌱\nA lonely piece dies, a crowded piece dies, and an empty square with exactly 3 neighbours grows a new one. After 171 generations, black took over.\nShould we start it from a famous position next time? 👇\nFollow @PnoyChess for a new chess lesson every day.\n#chess #gameoflife #chessvariant\nMusic: original score by PnoyChess",
+    "key": "What if chess pieces were alive? 🌱",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "What if chess pieces were alive? 🌱\n\nA lonely piece dies, a crowded piece dies, and an empty square with exactly 3 neighbours grows a new one. After 171 generations, black took over.\nShould we start it from a famous position next time? 👇\nMusic: original score by PnoyChess\n\n#chess",
+    "key": "What if chess pieces were alive? 🌱",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "70d28f751c3e119f45922b0374c787ba1511e84f4b854724f7af13e7a485ec54",
+   "coverSrc": "frame:1"
+  },
+  {
+   "day": "2026-12-22",
+   "slot": "1530",
+   "at": "2026-12-22T15:30:00+08:00",
+   "title": "Who was blocking the queen?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1530/12-22-1530-kosteniuk-vs-miruna-daria-lehaci-austria.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1530/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "One bishop stood in the road. So it walked into a rook. ♝\n👇 Would you have traded queens on move 26?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #chesssacrifice #chesstactics #sacrifice #kosteniuk\n\n.\n.\n.\nAnswer: Kosteniuk vs Lehaci, Austrian women's team league, 28 Nov 2026 (TWIC 1673). 25.f4 Qd4 26.Rxb7+! Kxb7 27.Bxa6+! Rxa6 28.Qb5+ Rb6 29.Qd7+ Ka6 30.Rxd4 cxd4 31.Nd1 Rb7 32.Qa4+ Kb6 33.Qxd4+ Kc7 34.a4 d5 35.exd5 Rb4 36.Qa7+ Kd6 37.Nc3 exd5 38.Nb5+ 1-0. The queen trade 26.Qxd4? cxd4 27.Ne2 Rxc4 loses a piece. If 38...Kc6 39.Qc7#.",
+    "key": "One bishop stood in the road. So it walk",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "One bishop stood in the road. So it walked into a rook. ♝\n\n👇 Would you have traded queens on move 26?\nAnswer: Kosteniuk vs Lehaci, Austrian women's team league, 28 Nov 2026 (TWIC 1673). 25.f4 Qd4 26.Rxb7+! Kxb7 27.Bxa6+! Rxa6 28.Qb5+ Rb6 29.Qd7+ Ka6 30.Rxd4 cxd4 31.Nd1 Rb7 32.Qa4+ Kb6 33.Qxd4+ Kc7 34.a4 d5 35.exd5 Rb4 36.Qa7+ Kd6 37.Nc3 exd5 38.Nb5+ 1-0. The queen trade 26.Qxd4? cxd4 27.Ne2 Rxc4 loses a piece. If 38...Kc6 39.Qc7#.\n\n#chess",
+    "key": "One bishop stood in the road. So it walk",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "0426783dc7625225d5ec005dec6f4085e75812f167ec5ebbf0d6d1512d3dcaf5",
+   "coverSrc": "12-22-1530-kosteniuk-vs-miruna-daria-lehaci-austria-drawn-cover.jpg"
   }
  ]
 }
