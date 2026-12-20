@@ -1,6 +1,6 @@
 {
  "v": 1,
- "pcAt": "2026-12-20T00:23:21.350Z",
+ "pcAt": "2026-12-20T00:30:49.987Z",
  "gasLive": true,
  "graceMin": 15,
  "pcFreshMin": 45,
@@ -628,6 +628,75 @@
    },
    "src": "0426783dc7625225d5ec005dec6f4085e75812f167ec5ebbf0d6d1512d3dcaf5",
    "coverSrc": "12-22-1530-kosteniuk-vs-miruna-daria-lehaci-austria-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-22",
+   "slot": "1800",
+   "at": "2026-12-22T18:00:00+08:00",
+   "title": "19 or 23 World Champions?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1800/12-22-1800-19-or-23-world-champions.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1800/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "19 World Chess Champions... or 23? A viewer on Facebook called this out — and BOTH numbers are right. 👑\n👇 Do you count 19 undisputed champions, or all 23 including the split era?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #worldchampion #chesshistory #kasparov #fide\n\n.\n.\n.\nAnswer: Answering a great call-out from Julius Ceasar on our World Champions video! There are 19 classical/undisputed World Champions from Steinitz (1886) to Javokhir Sindarov (2026). During the 1993-2006 split between Kasparov's PCA and FIDE, FIDE crowned 4 additional knockout World Champions who never held the classical title: Alexander Khalifman (1999), Ruslan Ponomariov (2002), Rustam Kasimdzhanov (2004), and Veselin Topalov (2005). 19 + 4 = 23!",
+    "key": "19 World Chess Champions... or 23? A vie",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "19 World Chess Champions... or 23? A\n\nAnswer: Answering a great call-out from Julius Ceasar on our World Champions video! There are 19 classical/undisputed World Champions from Steinitz (1886) to Javokhir Sindarov (2026). During the 1993-2006 split between Kasparov's PCA and FIDE, FIDE crowned 4 additional knockout World Champions who never held the classical title: Alexander Khalifman (1999), Ruslan Ponomariov (2002), Rustam Kasimdzhanov (2004), and Veselin Topalov (2005). 19 + 4 = 23!\n\n#chess",
+    "key": "19 World Chess Champions... or 23? A",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "8c894e612dee70be6bfa61410e8ef6af6e9cf3a990bd9d5874c34a24ee54108b",
+   "coverSrc": "12-22-1800-19-or-23-world-champions-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-22",
+   "slot": "1930",
+   "at": "2026-12-22T19:30:00+08:00",
+   "title": "Can two bishops checkmate?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1930/12-22-1930-two-bishops-mate.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/1930/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "No queen. No rook. Just two bishops and a king. ♗♗\n👇 Would you have played the check on e3?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #checkmate #chessendgame #twobishops\n\n.\n.\n.\nAnswer: 1. Bb7! (1. Be3+? Kxa8 is a draw) Kb8 2. Ba3 Ka7 3. Bc5+ Kb8 4. Ba6 Ka8 5. Kb6 Kb8 6. Bd6+ (6. Bb7?? is stalemate) Ka8 7. Bb7#. Chess pieces: merida by Armando Hernandez Marroquin.",
+    "key": "No queen. No rook. Just two bishops and ",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "No queen. No rook. Just two bishops and a king. ♗♗\n\n👇 Would you have played the check on e3?\nAnswer: 1. Bb7! (1. Be3+? Kxa8 is a draw) Kb8 2. Ba3 Ka7 3. Bc5+ Kb8 4. Ba6 Ka8 5. Kb6 Kb8 6. Bd6+ (6. Bb7?? is stalemate) Ka8 7. Bb7#. Chess pieces: merida by Armando Hernandez Marroquin.\n\n#chess",
+    "key": "No queen. No rook. Just two bishops and ",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "44aaa53cc9d01efaef9f7ead4c5d61b3486969de7ff68b5f6257d3b1e331a7f6",
+   "coverSrc": "12-22-1930-two-bishops-mate-drawn-cover.jpg"
+  },
+  {
+   "day": "2026-12-22",
+   "slot": "2000",
+   "at": "2026-12-22T20:00:00+08:00",
+   "title": "No check. Why did he give up?",
+   "video": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/2000/flow-saemisch-nimzowitsch-1923.mp4",
+   "cover": "https://mboylesm-wq.github.io/pnoychess-media/2026-12-22/2000/cover.jpg",
+   "ig": {
+    "post": true,
+    "caption": "No check, no mate, a full army on the board, and White resigned. Every move he had lost something.\n👇 Which White move would you have tried here?\nFollow @PnoyChess for a new chess lesson every day.\n#chess #zugzwang #nimzowitsch #chesshistory\n\n.\n.\n.\nAnswer: Copenhagen 1923: 20.e4 fxe4! 21.Qxh5 Rxf2 22.Qg5 Raf8 23.Kh1 R8f5 24.Qe3 Bd3 25.Rce1 h6! and White resigned. If 26.Kh2 R5f3 the queen is lost; 26.Qxd3 exd3; 26.Bc1 Bxb1.",
+    "key": "No check, no mate, a full army on the bo",
+    "thumbOffsetMs": 1000
+   },
+   "threads": {
+    "post": true,
+    "text": "No check, no mate, a full army on the board, and White resigned. Every move he had lost something.\n\n👇 Which White move would you have tried here?\nAnswer: Copenhagen 1923: 20.e4 fxe4! 21.Qxh5 Rxf2 22.Qg5 Raf8 23.Kh1 R8f5 24.Qe3 Bd3 25.Rce1 h6! and White resigned. If 26.Kh2 R5f3 the queen is lost; 26.Qxd3 exd3; 26.Bc1 Bxb1.\n\n#chess",
+    "key": "No check, no mate, a full army on the bo",
+    "topicTag": "chess",
+    "replyControl": "everyone"
+   },
+   "src": "b5ed1fb62c31aa75e3a49973282341ca10ce29f3a1268a531578bf0ca526a97f",
+   "coverSrc": "flow-saemisch-nimzowitsch-1923-drawn-cover.jpg"
   }
  ]
 }
